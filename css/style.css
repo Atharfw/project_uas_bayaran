@@ -250,6 +250,8 @@ ul { list-style: none; }
 
 .head-photo.cover img { opacity: .5; }
 
+.head-photo.dim img { opacity: .4; filter: brightness(.55) saturate(.8); }
+
 .head-photo.moon-right { top: calc(var(--nav) + 40px); right: max(var(--margin), calc((100% - 1200px) / 2)); width: clamp(160px, 24vw, 340px); }
 
 .head-photo.moon-right img { filter: drop-shadow(0 0 48px rgb(249 246 240 / .25)); }

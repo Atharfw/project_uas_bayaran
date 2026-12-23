@@ -31,6 +31,7 @@ Kolom "Unggah" adalah tanggal foto masuk Pexels. Foto sebelum 2022 aman dari AI 
 | Lokasi | lokasi-yuyuan.jpg | Arsitektur tradisional Shanghai (belum pasti Yuyuan) | Nadine K | 37052918 | 2026-04-12 |
 | Lokasi | lokasi-qinhuai.jpg | Kuil Konfusius Fuzimiao, Nanjing | fusheng L | 20576906 | 2024-03-10 |
 | Lokasi | lokasi-xian.jpg | Menara tembok Xi'an | Kowal Tyler | 5305571 | 2020-09-07 |
+| Lokasi | lokasi-peta.jpg | Peta kertas Asia dengan tulisan CHINA | Nothing Ahead | 6564828 | 2021-01-22 |
 | Suasana | suasana-barongsai.jpg | Rombongan barongsai berbaju merah | Lucas Tran | 27666197 | 2024-08-09 |
 | Suasana | suasana-air.jpg | Lentera memantul di air | Grant Allen | 26441310 | 2024-06-16 |
 | Penutup | penutup-kembang-api.jpg | Kembang api di atas paviliun | Yifan Lai | 34168008 | 2025-10-05 |
