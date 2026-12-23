@@ -250,11 +250,16 @@ ul { list-style: none; }
 
 .head-photo.cover img { opacity: .5; }
 
+.head-photo.moon-right { top: calc(var(--nav) + 40px); right: max(var(--margin), calc((100% - 1200px) / 2)); width: clamp(160px, 24vw, 340px); }
+
+.head-photo.moon-right img { filter: drop-shadow(0 0 48px rgb(249 246 240 / .25)); }
+
 .page-head:has(.head-photo) > :not(.head-photo) { text-shadow: 0 2px 18px var(--night); }
 
 @media (max-width: 600px) {
   .head-photo.right { width: 100%; mask-image: linear-gradient(to bottom, #000 20%, transparent); }
   .head-photo.right img { opacity: .45; }
+  .head-photo.moon-right { top: calc(var(--nav) + 16px); width: 120px; opacity: .6; }
 }
 
 .page-head > p:not(.lead) { grid-column: 1 / -1; color: var(--gold); font-size: 1.125rem; }
@@ -454,10 +459,6 @@ ul { list-style: none; }
   .split-text { grid-column: 1 / -1; }
 }
 
-.finale .photo { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
-
-.finale figcaption { grid-column: 1 / -1; color: var(--muted); font-size: .875rem; padding-top: 8px; }
-
 .steps { row-gap: 48px; padding-block: 96px; }
 
 .steps .prose { grid-column: span 4; border-top: 1px solid var(--gold); padding-top: 20px; }
@@ -475,7 +476,6 @@ ul { list-style: none; }
 .farewell .actions { justify-content: center; }
 
 @media (max-width: 1100px) {
-  .finale .photo { aspect-ratio: 16 / 9; }
   .steps .prose { grid-column: 1 / -1; }
 }
 
