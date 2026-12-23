@@ -74,10 +74,17 @@
           <p>Secarik kertas berisi teka-teki ditempel pada lentera. Siapa yang menebak benar, boleh membawa pulang hadiah kecil.</p>
         </div>
         <form class="riddle" novalidate>
-          <p class="label">Teka-teki 1 dari 3</p>
-          <p>Semakin banyak kamu ambil dariku, semakin besar aku. Apa aku?</p>
-          <label for="jawaban">Jawabanmu</label>
-          <input id="jawaban" name="jawaban" autocomplete="off">
+          <p class="label riddle-count">Teka-teki 1 dari 3</p>
+          <p class="riddle-q">Semakin banyak kamu ambil dariku, semakin besar aku. Apa aku?</p>
+          <div class="riddle-row">
+            <label for="jawaban">Jawabanmu</label>
+            <div class="riddle-field">
+              <input id="jawaban" name="jawaban" autocomplete="off">
+              <button type="submit">Tebak</button>
+            </div>
+          </div>
+          <button class="riddle-again" type="button" hidden>Main lagi</button>
+          <p class="riddle-note" aria-live="polite"></p>
         </form>
       </article>
 
