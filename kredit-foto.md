@@ -35,3 +35,5 @@ Kolom "Unggah" adalah tanggal foto masuk Pexels. Foto sebelum 2022 aman dari AI 
 | Suasana | suasana-barongsai.jpg | Rombongan barongsai berbaju merah | Lucas Tran | 27666197 | 2024-08-09 |
 | Suasana | suasana-air.jpg | Lentera memantul di air | Grant Allen | 26441310 | 2024-06-16 |
 | Penutup | penutup-kembang-api.jpg | Kembang api di atas paviliun | Yifan Lai | 34168008 | 2025-10-05 |
+
+Peta Tiongkok di halaman Lokasi digambar dari data Natural Earth (ne_50m_admin_0_countries, public domain, naturalearthdata.com).
